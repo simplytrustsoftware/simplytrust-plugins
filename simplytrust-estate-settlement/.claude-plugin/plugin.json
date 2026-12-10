@@ -25,7 +25,7 @@
     "renunciation of executor",
     "small estate affidavit"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://simplytrust.com/plugins/",
   "supportUrl": "https://simplytrust.com/contact/",
   "privacyPolicyUrl": "https://simplytrust.com/privacy/",
