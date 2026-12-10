@@ -16,7 +16,7 @@ SimplyTrust prepares an estate settlement document for the state whose court han
 - Check what a document still needs before it can be prepared
 - State which court or office a document goes to, its deadline and how it is signed, with the citation
 
-In a conversation it asks for the answers a document needs, checks each answer against the form's rules, states how the document is signed and where it is filed in the state with the citation, and shows the assembled document in the conversation. A link then opens the document on simplytrust.com, where you add your address and contact details, review every entry and download the PDF with a page on how it is signed and filed.
+In a conversation it asks for the answers a document needs, checks each answer against the form's rules, states how the document is signed and where it is filed in the state with the citation, and shows the assembled document in the conversation. A link then opens the document on simplytrust.com, where you add your address and contact details, review every entry and save the PDF with a page on how it is signed and filed.
 
 Each document's wording is fixed by SimplyTrust to the state's rule and assembled from your answers. Nothing is written to order. In some states the document is the state's own court form, filled in; the conversation then shows what the document provides, and you see the form on simplytrust.com.
 
@@ -33,16 +33,6 @@ Anthropic handles your conversation under its own terms and privacy policy.
 ## What it is not
 
 SimplyTrust is not a law firm. This is self-help document preparation, not legal advice, and no attorney reviews your answers. The plugin does not advise on whether to serve as executor, does not file anything with a court, does not review a document written elsewhere and is not for a contested estate. Where a state's courts publish a form of their own that SimplyTrust does not fill, it says so and prepares nothing for that state.
-
-## Install
-
-In Claude Code:
-
-```
-/plugin install simplytrust-estate-settlement --marketplace simplytrustsoftware/simplytrust-plugins
-```
-
-In Claude, add it from the plugin directory, then connect the SimplyTrust server on the plugin's Connectors tab.
 
 ## Privacy, terms and support
 

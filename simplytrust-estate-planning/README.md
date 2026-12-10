@@ -13,7 +13,7 @@ SimplyTrust prepares an estate planning document for your state from the answers
 - Check what a document still needs before it can be prepared
 - State how each document is signed in your state, with the citation
 
-In a conversation it asks for the answers a document needs, checks each answer against the form's rules, states how the document is signed in your state (witnesses, notary, minimum age) with the citation, and shows the assembled document in the conversation. A link then opens the document on simplytrust.com, where you add your address and contact details, review every entry and download the PDF with the signing pages for your state.
+In a conversation it asks for the answers a document needs, checks each answer against the form's rules, states how the document is signed in your state (witnesses, notary, minimum age) with the citation, and shows the assembled document in the conversation. A link then opens the document on simplytrust.com, where you add your address and contact details, review every entry and save the PDF with the signing pages for your state.
 
 Each document's wording is fixed by SimplyTrust and assembled from your answers. Nothing is written to order.
 
@@ -32,16 +32,6 @@ Anthropic handles your conversation under its own terms and privacy policy.
 ## What it is not
 
 SimplyTrust is not a law firm. This is self-help document preparation, not legal advice, and no attorney reviews your answers. The plugin does not create or review a trust, does not review a document written elsewhere and is not for a contested estate.
-
-## Install
-
-In Claude Code:
-
-```
-/plugin install simplytrust-estate-planning --marketplace simplytrustsoftware/simplytrust-plugins
-```
-
-In Claude, add it from the plugin directory, then connect the SimplyTrust server on the plugin's Connectors tab.
 
 ## Privacy, terms and support
 
