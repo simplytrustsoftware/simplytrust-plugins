@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simplytrust-estate-planning": {
+      "type": "http",
+      "url": "https://simplytrust.com/mcp/planning/claude"
+    }
+  }
+}

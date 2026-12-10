@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simplytrust-estate-settlement": {
+      "type": "http",
+      "url": "https://simplytrust.com/mcp/settlement/claude"
+    }
+  }
+}

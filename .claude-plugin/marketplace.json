@@ -1,0 +1,20 @@
+{
+  "name": "simplytrust",
+  "description": "SimplyTrust plugins for Claude: prepare a state-specific estate planning or estate settlement document from your answers.",
+  "owner": {
+    "name": "SimplyTrust",
+    "url": "https://simplytrust.com/"
+  },
+  "plugins": [
+    {
+      "name": "simplytrust-estate-planning",
+      "source": "./simplytrust-estate-planning",
+      "description": "Prepare a state-specific will, codicil, pour-over will, power of attorney (financial or healthcare) or transfer on death deed from your answers."
+    },
+    {
+      "name": "simplytrust-estate-settlement",
+      "source": "./simplytrust-estate-settlement",
+      "description": "Prepare state-specific estate settlement documents from your answers: a petition for probate, a renunciation of executor, a small estate affidavit, an estate inventory, estate closing documents, and affidavits of death and heirship."
+    }
+  ]
+}
