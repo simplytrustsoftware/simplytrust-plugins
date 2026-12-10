@@ -20,5 +20,10 @@
     "advance directive",
     "transfer on death deed",
     "estate planning"
-  ]
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://simplytrust.com/plugins/",
+  "supportUrl": "https://simplytrust.com/contact/",
+  "privacyPolicyUrl": "https://simplytrust.com/privacy/",
+  "termsOfServiceUrl": "https://simplytrust.com/terms/"
 }
