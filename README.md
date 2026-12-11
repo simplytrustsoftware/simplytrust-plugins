@@ -2,8 +2,8 @@
 
 Two plugins that prepare a document for your state from the answers you give in a Claude conversation. You finish each document on simplytrust.com. Both are free and need no account.
 
-- [SimplyTrust Estate Planning](simplytrust-estate-planning/): a last will, a codicil, a pour-over will, a financial or healthcare power of attorney, and a transfer on death deed.
-- [SimplyTrust Estate Settlement](simplytrust-estate-settlement/): a petition for probate, a renunciation of executor, a small estate affidavit, an estate inventory, estate closing documents, and affidavits of death and heirship.
+- [SimplyTrust Estate Planning](simplytrust-estate-planning/): a last will, a codicil, a pour-over will, a financial or healthcare power of attorney, a HIPAA release, a living will, a transfer on death deed, a Lady Bird deed and a vehicle transfer on death designation.
+- [SimplyTrust Estate Settlement](simplytrust-estate-settlement/): a petition for probate, a renunciation of executor, a small estate affidavit, an estate inventory, a notice to creditors, estate closing documents, and affidavits of death and heirship.
 
 ## Install
 

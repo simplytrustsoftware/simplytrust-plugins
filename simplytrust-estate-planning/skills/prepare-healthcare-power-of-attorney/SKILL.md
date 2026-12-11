@@ -54,7 +54,7 @@ Say what SimplyTrust does and that a doctor or a licensed attorney handles the r
 - whether a hospital, a doctor or a court will follow the document, or how a court would treat it;
 - for an instruction or a provision written to order;
 - about a person who can no longer decide for themselves, a guardianship or a conservatorship;
-- for a living will, a do-not-resuscitate order, a POLST or any medical order: those are not prepared here;
+- for a do-not-resuscitate order, a POLST or any medical order: those are not prepared here;
 - to review or fix a document written elsewhere;
 - to sign, witness or notarize anything. Signing happens on paper after the PDF is saved, as the PDF's signing pages describe.
 

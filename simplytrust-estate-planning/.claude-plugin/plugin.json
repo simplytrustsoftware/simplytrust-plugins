@@ -1,8 +1,8 @@
 {
   "name": "simplytrust-estate-planning",
   "displayName": "SimplyTrust Estate Planning",
-  "version": "1.0.0",
-  "description": "Prepare a state-specific will, codicil, pour-over will, power of attorney (financial or healthcare) or transfer on death deed from your answers.",
+  "version": "1.1.0",
+  "description": "Prepare a state-specific will, codicil, power of attorney (financial or healthcare), HIPAA release or living will, or a deed or vehicle designation that names who takes property at death.",
   "author": {
     "name": "SimplyTrust",
     "url": "https://simplytrust.com/"
@@ -18,7 +18,11 @@
     "power of attorney",
     "healthcare power of attorney",
     "advance directive",
+    "hipaa release",
+    "living will",
     "transfer on death deed",
+    "lady bird deed",
+    "vehicle transfer on death",
     "estate planning"
   ],
   "icon": "./.claude-plugin/icon.png",

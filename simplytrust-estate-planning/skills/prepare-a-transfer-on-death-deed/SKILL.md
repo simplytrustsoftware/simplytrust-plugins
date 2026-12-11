@@ -58,7 +58,7 @@ Say what SimplyTrust does and that a licensed attorney handles the rest when the
 - whom to name as beneficiary, in what shares, or whether a deed suits them better than a will or a trust;
 - how the property is titled now, who is on the title, or how to fix a title problem;
 - what the deed means for a mortgage, taxes, creditors, a spouse's rights or public benefits;
-- for a deed that transfers property now, a Lady Bird deed, or a vehicle;
+- for a deed that transfers property now;
 - to review or fix a deed written elsewhere;
 - to sign, witness, notarize or record anything. Signing and recording happen on paper after the PDF is saved, as the PDF's signing and recording pages describe.
 

@@ -9,12 +9,12 @@
     {
       "name": "simplytrust-estate-planning",
       "source": "./simplytrust-estate-planning",
-      "description": "Prepare a state-specific will, codicil, pour-over will, power of attorney (financial or healthcare) or transfer on death deed from your answers."
+      "description": "Prepare a state-specific will, codicil, power of attorney (financial or healthcare), HIPAA release or living will, or a deed or vehicle designation that names who takes property at death."
     },
     {
       "name": "simplytrust-estate-settlement",
       "source": "./simplytrust-estate-settlement",
-      "description": "Prepare state-specific estate settlement documents from your answers: a petition for probate, a renunciation of executor, a small estate affidavit, an estate inventory, estate closing documents, and affidavits of death and heirship."
+      "description": "Prepare state-specific estate settlement documents from your answers: a petition for probate, a renunciation of executor, a small estate affidavit, an estate inventory, a notice to creditors, estate closing documents, and affidavits of death and heirship."
     }
   ]
 }

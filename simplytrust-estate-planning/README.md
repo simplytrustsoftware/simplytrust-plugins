@@ -9,11 +9,17 @@ SimplyTrust prepares an estate planning document for your state from the answers
 - Prepare a pour-over will that leaves your estate to your living trust
 - Prepare a durable financial power of attorney that names your agent
 - Prepare a healthcare power of attorney that names your agent and records your treatment wishes
+- Prepare a HIPAA release that names who may receive your medical records
+- Start a living will from your state and your name, with every treatment choice made on simplytrust.com
 - Start a transfer on death deed that names who takes your real property at your death
+- Start a Lady Bird deed in the states that recognize one
+- Start a vehicle transfer on death designation in the states that have one
 - Check what a document still needs before it can be prepared
 - State how each document is signed in your state, with the citation
 
 In a conversation it asks for the answers a document needs, checks each answer against the form's rules, states how the document is signed in your state (witnesses, notary, minimum age) with the citation, and shows the assembled document in the conversation. A link then opens the document on simplytrust.com, where you add your address and contact details, review every entry and save the PDF with the signing pages for your state.
+
+A transfer on death deed, a Lady Bird deed, a vehicle transfer on death designation and a living will are started in the conversation and finished on simplytrust.com. The property or the vehicle is described there, and a living will's treatment choices are made there, on your state's form. The plugin does not ask where a property is, for a vehicle's identification, title or plate number, or about your treatment wishes for a living will.
 
 Each document's wording is fixed by SimplyTrust and assembled from your answers. Nothing is written to order.
 
@@ -25,7 +31,7 @@ The answers you give for a document are sent to that server, which checks them a
 
 The link you are given to finish on simplytrust.com carries your answers in readable form. Anyone who has the link can read them.
 
-A healthcare power of attorney records health care wishes: your choices about life-sustaining treatment, mental health treatment and organ donation, and who may see your medical records. Before any of those questions the plugin tells you that those answers are sent to SimplyTrust, are not stored and travel in the finishing link, and asks whether you agree. It asks nothing about your health, your diagnoses or your care, gives no medical advice, and does not prepare a living will or a medical order.
+A healthcare power of attorney records health care wishes: your choices about life-sustaining treatment, mental health treatment and organ donation, and who may see your medical records. A HIPAA release names who may receive your medical records, which records and until when. Before any of those questions, for either document, the plugin tells you that those answers are sent to SimplyTrust, are not stored and travel in the finishing link, and asks whether you agree. It asks nothing about your health, your diagnoses or your care, gives no medical advice, and does not prepare a medical order.
 
 Anthropic handles your conversation under its own terms and privacy policy.
 

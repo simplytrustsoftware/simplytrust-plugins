@@ -56,7 +56,7 @@ Say what SimplyTrust does and that a licensed attorney handles the rest when the
 - whether a bank, a court or anyone else will accept the document, or how a court would treat it;
 - for a limitation or a provision written to order;
 - about a person who can no longer sign for themselves, a guardianship or a conservatorship;
-- for a living will or any medical order, or for medical advice;
+- for a medical order, or for medical advice;
 - to review or fix a power of attorney written elsewhere;
 - to sign, witness, notarize or record anything. Signing happens on paper after the PDF is saved, as the PDF's signing pages describe.
 

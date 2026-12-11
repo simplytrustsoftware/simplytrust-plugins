@@ -8,6 +8,7 @@ SimplyTrust prepares an estate settlement document for the state whose court han
 - Prepare a renunciation of executor for an estate being probated in most US states or DC
 - Prepare a small estate affidavit in the states where a person prepares one
 - Prepare an estate inventory: the estate's property, each item's value, and the totals
+- Prepare a notice to creditors in the states where the representative prepares it
 - Prepare the documents that close an estate: the closing statement, petition for discharge or final account
 - Start an affidavit of death for a surviving co-owner or a transfer on death deed beneficiary
 - Start an affidavit of heirship stating a family's history for the land records
