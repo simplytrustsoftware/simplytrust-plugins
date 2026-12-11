@@ -2,7 +2,7 @@
   "name": "simplytrust",
   "description": "SimplyTrust plugins for Claude: prepare a state-specific estate planning or estate settlement document from your answers.",
   "owner": {
-    "name": "SimplyTrust Software Inc.",
+    "name": "SimplyTrust",
     "url": "https://simplytrust.com/"
   },
   "plugins": [
