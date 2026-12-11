@@ -1,10 +1,10 @@
 {
   "name": "simplytrust-estate-planning",
   "displayName": "SimplyTrust Estate Planning",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Prepare a state-specific will, codicil, power of attorney (financial or healthcare), HIPAA release or living will, or a deed or vehicle designation that names who takes property at death.",
   "author": {
-    "name": "SimplyTrust",
+    "name": "SimplyTrust Software Inc.",
     "url": "https://simplytrust.com/"
   },
   "homepage": "https://simplytrust.com/",

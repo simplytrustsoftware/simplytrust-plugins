@@ -1,10 +1,10 @@
 {
   "name": "simplytrust-estate-settlement",
   "displayName": "SimplyTrust Estate Settlement",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Prepare state-specific estate settlement documents from your answers: a petition for probate, a renunciation of executor, a small estate affidavit, an estate inventory, a notice to creditors, estate closing documents, and affidavits of death and heirship.",
   "author": {
-    "name": "SimplyTrust",
+    "name": "SimplyTrust Software Inc.",
     "url": "https://simplytrust.com/"
   },
   "homepage": "https://simplytrust.com/",
